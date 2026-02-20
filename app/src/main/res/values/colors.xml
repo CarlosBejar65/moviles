@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="calculator_background">#FF000000</color> <!-- Black -->
+
+    <color name="button_number_bg">#FF333333</color> <!-- Dark Grey -->
+    <color name="button_number_bg_pressed">#FF4F4F4F</color>
+
+    <color name="button_special_bg">#FFA5A5A5</color> <!-- Light Grey -->
+    <color name="button_special_bg_pressed">#FFD6D6D6</color>
+
+    <color name="button_operator_bg">#FF00A86B</color> <!-- Green -->
+    <color name="button_operator_bg_pressed">#FF34C759</color>
+
+    <color name="text_color_primary">#FFFFFFFF</color> <!-- White -->
+    <color name="text_color_secondary">#FF000000</color> <!-- Black -->
+</resources>

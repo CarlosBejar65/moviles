@@ -1,0 +1,38 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.CalculadoraJCBG" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <!-- <item name="colorPrimary">@color/my_light_primary</item> -->
+    </style>
+
+    <style name="Theme.CalculadoraJCBG" parent="Base.Theme.CalculadoraJCBG" />
+
+    <!-- Base style for all calculator buttons -->
+    <style name="CalculatorButtonBase" parent="Widget.AppCompat.Button.Borderless">
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">match_parent</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:textSize">28sp</item>
+        <item name="android:layout_margin">6dp</item>
+        <item name="android:gravity">center</item>
+    </style>
+
+    <!-- Style for number buttons -->
+    <style name="CalculatorButton.Number" parent="CalculatorButtonBase">
+        <item name="android:background">@drawable/button_background_number</item>
+        <item name="android:textColor">@color/text_color_primary</item>
+    </style>
+
+    <!-- Style for operator buttons -->
+    <style name="CalculatorButton.Operator" parent="CalculatorButtonBase">
+        <item name="android:background">@drawable/button_background_operator</item>
+        <item name="android:textColor">@color/text_color_primary</item>
+    </style>
+
+    <!-- Style for special buttons (like C) -->
+    <style name="CalculatorButton.Special" parent="CalculatorButtonBase">
+        <item name="android:background">@drawable/button_background_special</item>
+        <item name="android:textColor">@color/text_color_secondary</item>
+    </style>
+
+</resources>
